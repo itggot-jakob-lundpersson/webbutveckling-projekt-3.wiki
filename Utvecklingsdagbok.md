@@ -1,5 +1,16 @@
+28 mars 2019
+Vad har jag gjort?
+Jag har fixade problemen från förra veckan genom att läsa igenom koden och använda semantiska html-element mer effektivt istället för att skapa överdrivet många klasser. Jag har även "animerat" sidomenyn med CSS med hjälp av transitions. Sedan har jag skapat html filer för alla mina tänkta sidor och länkat dessa till varandra samt huvudsidan genom sidomenyn.
+
+Vad gick bra? Vad gick dåligt?
+Jag lyckades fixa tidigare problem och redigera min kod för att göra den mer strukturerad.
+
+Vad ska jag göra nästa gång?
+Lägga in innehåll i övriga sidor samt skapa en version av dessa för desktop.
+
+
 21 mars 2019
-Var har jag gjort?
+Vad har jag gjort?
 Jag har lagt in rutor i min huvudsida som är menade att länka till resten av sidorna. Jag har även skapat en sidomeny som öppnas vid klicket av en ikon. Här har jag avvikit lite från min skiss genom att lägga till en ny ikon som ska stänga menyn.
 
 Vad gick bra? Vad gick dåligt?
