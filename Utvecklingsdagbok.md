@@ -1,5 +1,12 @@
 28 mars 2019
 Vad har jag gjort?
+Lagt in innehåll för sidorna i mobil mestadels enligt skiss. I mån av tid har vissa saker uteslutits, mestadels funktionalitet som popup-fönster och visuella effekter som att muspekaren ändras vid hover. Innehåll har bestått mestadels av bilder som redigerats i Photoshop enligt icke-skadliga metoder för bildhantering.
+
+Vad gick bra? Vad gick dåligt?
+Det som jag har gjort gick bra. I mån av tid blev sidan dock inte klar då den inte alls är anpassad för desktop. 
+
+28 mars 2019
+Vad har jag gjort?
 Jag har fixade problemen från förra veckan genom att läsa igenom koden och använda semantiska html-element mer effektivt istället för att skapa överdrivet många klasser. Jag har även "animerat" sidomenyn med CSS med hjälp av transitions. Sedan har jag skapat html filer för alla mina tänkta sidor och länkat dessa till varandra samt huvudsidan genom sidomenyn.
 
 Vad gick bra? Vad gick dåligt?
